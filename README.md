@@ -23,6 +23,7 @@ soporte Windows quedó estacionado: el MVP compila solo en Linux.
 |---|---|
 | [`docs/Requerimientos.md`](docs/Requerimientos.md) | Enunciado y pruebas exigidas |
 | [`docs/Arquitectura.md`](docs/Arquitectura.md) | ADRs, componentes, interfaces, protocolo, medición, límites y pruebas |
+| [`docs/Glosario.md`](docs/Glosario.md) | Términos, siglas, unidades y mensajes que aparecen en la TUI |
 | [`docs/diagrama.drawio`](docs/diagrama.drawio) | Componentes, clases, secuencia, estados y leyenda |
 
 ## Requisitos

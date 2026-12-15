@@ -11,8 +11,6 @@
 #include "ui/MainScene.hpp"
 
 int main() {
-    // WP4: la TUI usa el controlador real. El worker se lanza como proceso hijo
-    // y el padre muestrea /proc/<pid> sin compartir memoria con la carga.
     const memtest::SystemInfo info = memtest::read_system_info();
     auto controller = std::make_unique<memtest::ExperimentController>(
         memtest::make_metrics_source(),
