@@ -1,5 +1,7 @@
 # mem-test · Laboratorio de concurrencia y memoria
 
+**English summary:** mem-test is a Linux TUI application for configuring, running, stopping and comparing controlled concurrency and memory experiments. The workload runs in an isolated child process while the main process samples `/proc/<pid>` and keeps a live system monitor, so the UI stays responsive and the session stays safe. It offers limits, history, comparison, CSV export and headless tests, and its interface is built with GuayabaTUIEngine.
+
 Aplicación TUI para Linux que configura, ejecuta, detiene y compara experimentos
 controlados de concurrencia y memoria. La carga corre en un proceso hijo aislado;
 el proceso principal muestrea `/proc/<pid>` y presenta los resultados sin
